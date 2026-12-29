@@ -3,7 +3,7 @@ import mahi from "../../assets/mahi.png";
 const Hero = () => {
 
   const openResume = () => {
-  window.open("/Mahi77_resume.pdf", "_blank", "noopener,noreferrer");
+  window.open("/Kavali_Maheswari_Resume.pdf", "_blank", "noopener,noreferrer");
 };
   return (
     <div className='hero' id='home'>
