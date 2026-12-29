@@ -98,6 +98,7 @@ body {
     background: #32323c;
     color: #fff;
     font-size: 16px;
+    box-sizing: border-box;
 }
 
 /* ✅ Textarea */
@@ -109,6 +110,7 @@ body {
     background: #32323c;
     color: #fff;
     font-size: 16px;
+    box-sizing: border-box;
 }
 
 /* ✅ Button */

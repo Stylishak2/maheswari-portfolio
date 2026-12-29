@@ -148,3 +148,43 @@
   width: 25px;
   height: 25px;
 }
+
+@media (max-width: 768px) {
+  .mywork {
+    margin: 45px auto;
+    padding: 0 20px;
+    gap: 35px;
+  }
+  .mywork-title h1 {
+    font-size: 42px;
+  }
+  .mywork-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+  .mywork-container img {
+    height: 190px;
+  }
+  .mywork-container img:hover {
+    transform: scale(1.03);
+  }
+}
+
+@media (max-width: 480px) {
+  .mywork {
+    margin: 35px auto;
+    padding: 0 15px;
+    gap: 28px;
+  }
+  .mywork-title h1 {
+    font-size: 34px;
+  }
+  .mywork-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .mywork-container img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+}
